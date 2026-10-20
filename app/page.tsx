@@ -516,6 +516,7 @@ export default async function Home() {
           <a href="#modules">Data</a>
           <a href="#monitor">Analysis</a>
           <a href="#network">Cooperation</a>
+          <a href="https://sudanhub2026.blogspot.com/">SudanHub</a>
 
         </div>
 
