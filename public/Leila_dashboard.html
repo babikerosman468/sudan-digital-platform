@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="المنصة الإلكترونية الخدمية الشاملة للتعليم الجامعي الحكومي والخاص للسودانيين في مصر">
+<title>ليلى | منصة التعليم الجامعي للسودانيين في مصر</title>
+<style>
+:root{
+  --navy:#102b46;--blue:#176b87;--teal:#159895;--gold:#d6a84f;
+  --ink:#203247;--muted:#66788a;--paper:#f3f7fa;--white:#fff;
+  --line:#dce6ed;--shadow:0 12px 32px rgba(16,43,70,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Tahoma","Arial",sans-serif;background:var(--paper);color:var(--ink);line-height:1.8}
+a{color:inherit;text-decoration:none}
+header{background:linear-gradient(125deg,#102b46,#176b87 70%,#159895);color:white;padding:22px 6%;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff22;border-radius:50%;left:-100px;top:-190px;box-shadow:0 0 0 35px #ffffff0b,0 0 0 75px #ffffff08}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:20px;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:13px}
+.logo{width:52px;height:52px;border-radius:16px;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:27px;font-weight:bold}
+.brand strong{display:block;font-size:23px}.brand small{color:#d8e9ef}
+.top-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 17px;border-radius:10px;font-weight:bold;border:1px solid #ffffff66;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-light{background:white;color:var(--navy)}
+.btn-outline{color:white}
+.hero{max-width:1000px;padding:48px 0 34px;position:relative;z-index:1}
+.eyebrow{color:#f5d68e;font-weight:bold;letter-spacing:.3px}
+.hero h1{font-size:clamp(27px,4vw,43px);line-height:1.55;margin:8px 0 12px}
+.hero p{font-size:17px;color:#e3eff4;max-width:780px;margin:0}
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:24px;color:#e5f1f5;font-size:14px}
+nav{background:white;box-shadow:0 3px 15px #102b4610;position:sticky;top:0;z-index:5;padding:0 5%;display:flex;gap:6px;overflow-x:auto}
+nav a{white-space:nowrap;padding:14px 13px;color:var(--navy);font-weight:bold;border-bottom:3px solid transparent}
+nav a:hover{color:var(--teal);border-color:var(--teal)}
+main{max-width:1200px;margin:auto;padding:34px 22px 60px}
+.section{margin:34px 0;scroll-margin-top:80px}
+.section-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.section-head .num{background:#e0f1f2;color:#087c7a;border-radius:12px;padding:7px 12px;font-weight:bold}
+h2{font-size:25px;color:var(--navy);margin:0}
+.lead{color:var(--muted);margin:4px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid.two{grid-template-columns:repeat(2,1fr)}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;color:var(--blue);font-size:18px}
+.card p{margin:0;color:var(--muted)}
+.icon{width:42px;height:42px;border-radius:12px;background:#e8f4f5;color:#087c7a;display:grid;place-items:center;font-size:21px;margin-bottom:12px}
+ul{padding-right:20px;margin:9px 0 0}li{margin:5px 0}
+.callout{background:linear-gradient(110deg,#e9f4f6,#fff);border-right:5px solid var(--teal);padding:20px 22px;border-radius:13px;margin:18px 0}
+.callout strong{color:var(--navy)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.step{background:white;border:1px solid var(--line);border-radius:14px;padding:17px}
+.step b{display:block;color:var(--teal);font-size:14px;margin-bottom:5px}
+.table-wrap{overflow-x:auto;background:white;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th,td{text-align:right;padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#eaf2f6;color:var(--navy)}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;background:#edf6f6;color:#087c7a;padding:3px 10px;border-radius:20px;font-size:13px;font-weight:bold}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.kpi{background:var(--navy);color:white;border-radius:14px;padding:18px}
+.kpi strong{display:block;color:#f2d18a;font-size:18px}
+.kpi span{font-size:14px;color:#dce9ef}
+.footer{background:var(--navy);color:#dce8ee;padding:28px 6%;text-align:center}
+.footer strong{color:white}
+.external{background:var(--gold);color:#172c40;border:0}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){header{padding:18px 5%}.topbar{align-items:flex-start;flex-direction:column}.hero{padding:34px 0 22px}.grid,.grid.two,.kpis{grid-template-columns:1fr}.steps{grid-template-columns:1fr}main{padding:22px 15px 45px}nav a{padding:11px 9px;font-size:14px}}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="topbar">
+    <div class="brand"><div class="logo">ل</div><div><strong>ليلى | LEILA</strong><small>بوابة التعليم الجامعي للسودانيين في مصر</small></div></div>
+    <div class="top-actions">
+      <a class="btn btn-outline" href="#services">استكشف الخدمات</a>
+      <a class="btn btn-light" href="https://sudan-digital-platform.vercel.app/" target="_blank" rel="noopener">المنصة الرقمية الرئيسية ↗</a>
+    </div>
+  </div>
+  <div class="hero">
+    <div class="eyebrow">مبادرة تعليمية رقمية • مصر والسودان</div>
+    <h1>المنصة الإلكترونية الخدمية الشاملة للتعليم الجامعي الحكومي والخاص للسودانيين في مصر</h1>
+    <p>بوابة موحدة مقترحة لمساندة الطالب السوداني في رحلته الأكاديمية؛ من التعرف على الجامعات والتقديم، إلى متابعة الدراسة والخدمات، ثم التخرج والانتقال إلى فرص العمل.</p>
+    <div class="hero-meta"><span>الإدارة المقترحة: بروفيسور بابكر مالك عثمان</span><span>دكتوراه – جامعة لندن</span><span>Al Nahda University, Cairo</span></div>
+  </div>
+</header>
+<nav aria-label="التنقل الرئيسي">
+  <a href="#overview">التعريف</a><a href="#foundation">التأسيس</a><a href="#services">الخدمات</a><a href="#database">قواعد البيانات</a><a href="#students">الطلاب</a><a href="#staff">الكوادر</a><a href="#performance">الأداء</a><a href="#recommendations">التوصيات</a>
+</nav>
+<main>
+<section class="section" id="overview">
+ <div class="section-head"><span class="num">01</span><h2>الجهة المبادرة والرؤية</h2></div>
+ <div class="grid two">
+  <article class="card"><div class="icon">🎓</div><h3>الاسم المقترح</h3><p><b>Sudanese Higher Education Students: Egypt Platform</b><br>منصة تعليمية رقمية موحدة لخدمة الطلاب والطالبات السودانيين في مؤسسات التعليم العالي المصرية.</p></article>
+  <article class="card"><div class="icon">🤝</div><h3>الإدارة المقترحة</h3><p>بروفيسور بابكر مالك عثمان<br>دكتوراه جامعة لندن<br>Al Nahda University, Cairo<br><span class="pill">مبادرة للتنسيق المؤسسي</span></p></article>
+ </div>
+ <div class="callout"><strong>الرؤية:</strong> بناء منظومة رقمية موثوقة ومتكاملة تسهّل الوصول إلى المعلومات والخدمات التعليمية، وتعزز التنسيق بين الطلاب والجامعات والجهات ذات الصلة في مصر والسودان.</div>
+</section>
+
+<section class="section" id="foundation">
+ <div class="section-head"><span class="num">02</span><h2>الإنشاء والتأسيس</h2></div>
+ <p class="lead">إطار مؤسسي وتقني مقترح يضمن التكامل والاستدامة، مع مراعاة اعتماد الجهات المختصة قبل تقديم أي خدمة رسمية.</p>
+ <div class="grid">
+  <article class="card"><h3>المظلة المؤسسية</h3><p>مقترح إنشاء المنصة تحت مظلة المستشارية الثقافية للسفارة السودانية بالقاهرة، بالتعاون مع الإدارة العامة للوافدين بوزارة التعليم العالي المصرية وبيت السودان بالقاهرة، وفق موافقات الأطراف المعنية.</p></article>
+  <article class="card"><h3>المرجعية القانونية</h3><p>الاستناد إلى اتفاقيات التعاون التعليمي الثنائية ذات الصلة، والعمل بصورة تكاملية مع منصة «ادرس في مصر» والأنظمة الرسمية المعتمدة، دون الحلول محلها.</p></article>
+  <article class="card"><h3>البنية والتصميم</h3><p>تقنيات ويب قابلة للتوسع، واستضافة آمنة وموثوقة، وواجهة عربية وإنجليزية سهلة الاستخدام ومتوافقة مع الحاسوب واللوحي والهاتف.</p></article>
+ </div>
+</section>
+
+<section class="section" id="services">
+ <div class="section-head"><span class="num">03</span><h2>الخدمات الإلكترونية</h2></div>
+ <p class="lead">خدمات تغطي المراحل الأساسية للرحلة الأكاديمية للطالب.</p>
+ <div class="steps">
+  <div class="step"><b>المرحلة الأولى</b><h3>قبل القبول</h3><ul><li>دليل الجامعات الحكومية والخاصة المعترف بها.</li><li>حاسبة تقديرية للرسوم وتكاليف المعيشة.</li><li>إرشاد للتقديم عبر القنوات الرسمية.</li></ul></div>
+  <div class="step"><b>المرحلة الثانية</b><h3>بعد القبول</h3><ul><li>معلومات التأشيرة والإقامة.</li><li>إرشاد بشأن الرسوم ووسائل السداد الرسمية.</li><li>متابعة حالة الطلبات عند توفر الربط المعتمد.</li></ul></div>
+  <div class="step"><b>المرحلة الثالثة</b><h3>أثناء الدراسة</h3><ul><li>روابط منصات التعلم الإلكتروني.</li><li>دليل السكن والخدمات الطلابية.</li><li>التواصل مع المرشدين الأكاديميين.</li></ul></div>
+  <div class="step"><b>المرحلة الرابعة</b><h3>بعد التخرج</h3><ul><li>إرشادات استخراج الشهادات والبيانات.</li><li>دليل معادلة وتوثيق المؤهلات.</li><li>ربط الخريجين بفرص العمل والتواصل المهني.</li></ul></div>
+ </div>
+ <div class="callout"><strong>تنبيه تشغيلي:</strong> خدمات الدفع، التأشيرات، الإقامات، وإصدار الشهادات لا تُنفّذ إلا من خلال الجهات والقنوات الرسمية المرخصة. تعرض المنصة المعلومات وروابط الإحالة ما لم يتم اعتماد تكامل رسمي.</div>
+</section>
+
+<section class="section" id="database">
+ <div class="section-head"><span class="num">04</span><h2>قواعد البيانات والبنية المعلوماتية</h2></div>
+ <p class="lead">قاعدة بيانات مركزية مقترحة، تُبنى تدريجياً وفق الغرض المحدد، ومبدأ الحد الأدنى من البيانات، وضوابط الوصول والحماية.</p>
+ <div class="table-wrap"><table>
+ <thead><tr><th>نوع القاعدة</th><th>البيانات الأساسية المقترحة</th><th>هدف الاستخدام</th></tr></thead>
+ <tbody>
+ <tr><td><b>قاعدة الطلاب</b></td><td>معرّف رقمي، الجامعة، الكلية، التخصص، السنة الدراسية، وحالة الطلب</td><td>الإرشاد والمتابعة وتقديم الدعم</td></tr>
+ <tr><td><b>قاعدة الجامعات</b></td><td>اسم المؤسسة، نوعها، التخصصات، الرسوم المنشورة، وقنوات الاتصال</td><td>توجيه الطلاب ومقارنة الخيارات</td></tr>
+ <tr><td><b>قاعدة الخريجين</b></td><td>التخصص، سنة التخرج، بيانات تواصل اختيارية، والمسار المهني</td><td>شبكة الخريجين والتوظيف</td></tr>
+ <tr><td><b>قاعدة الوثائق</b></td><td>حالة المعاملة والوثائق المطلوبة، دون تخزين غير ضروري</td><td>تنظيم الإجراءات والإرشاد</td></tr>
+ <tr><td><b>القاعدة الإحصائية</b></td><td>بيانات مجمعة ومجهولة الهوية عن الاستخدام والخدمات</td><td>التخطيط وقياس الأداء</td></tr>
+ </tbody></table></div>
+</section>
+
+<section class="section" id="students">
+ <div class="section-head"><span class="num">05</span><h2>إدارة بيانات الطلاب والطالبات</h2></div>
+ <div class="grid">
+  <article class="card"><h3>ملف تعريفي رقمي</h3><p>إتاحة معرّف رقمي فريد عند التسجيل، وربطه بملف الطالب وفق موافقته وإجراءات التحقق المناسبة.</p></article>
+  <article class="card"><h3>تصنيف منظم</h3><p>تنظيم المعلومات حسب الجامعة والكلية والتخصص والسنة الدراسية وحالة الطلب؛ لتسهيل البحث وإنتاج الإحصاءات.</p></article>
+  <article class="card"><h3>الخصوصية والأمان</h3><p>صلاحيات وصول محددة، وموافقة واضحة، وتشفير وحماية للبيانات، وسياسة للاحتفاظ والحذف، والالتزام بالقوانين ذات الصلة.</p></article>
+ </div>
+</section>
+
+<section class="section" id="staff">
+ <div class="section-head"><span class="num">06</span><h2>إدارة بيانات الكوادر الأكاديمية والإدارية</h2></div>
+ <div class="grid two">
+  <article class="card"><h3>سجل مهني اختياري</h3><p>إنشاء سجل للكوادر السودانية الأكاديمية والإدارية الراغبة في المشاركة، يتضمن المؤهلات والخبرات والتخصصات والجهة المهنية.</p></article>
+  <article class="card"><h3>التواصل وبناء القدرات</h3><p>تسهيل التواصل المهني مع الطلاب، ودعم تنظيم الندوات وورش العمل والإرشاد الأكاديمي، بموافقة أصحاب البيانات.</p></article>
+ </div>
+</section>
+
+<section class="section" id="performance">
+ <div class="section-head"><span class="num">07</span><h2>مراقبة الأداء والتحسين والتطوير</h2></div>
+ <div class="kpis">
+  <div class="kpi"><strong>زمن المعالجة</strong><span>متوسط الوقت اللازم لمعالجة الاستفسارات والطلبات الإرشادية.</span></div>
+  <div class="kpi"><strong>رضا المستفيدين</strong><span>قياس رضا الطلاب وأولياء الأمور والجهات الشريكة.</span></div>
+  <div class="kpi"><strong>حل المشكلات</strong><span>عدد الحالات التي تمت متابعتها وإغلاقها وفق آلية موثقة.</span></div>
+ </div>
+ <div class="grid two" style="margin-top:16px">
+  <article class="card"><h3>الشكاوى والمقترحات</h3><p>نظام واضح لاستقبال الملاحظات وتصنيفها ومتابعتها مع حماية خصوصية مقدميها.</p></article>
+  <article class="card"><h3>التقارير والتطوير</h3><p>تقارير ربع سنوية وسنوية، واستطلاعات رضا دورية، وفريق تقني وإداري مسؤول عن التحسين المستمر.</p></article>
+ </div>
+</section>
+
+<section class="section" id="recommendations">
+ <div class="section-head"><span class="num">08</span><h2>الخاتمة والتوصيات</h2></div>
+ <div class="callout"><strong>استثمار استراتيجي في رأس المال البشري السوداني.</strong><br>إن إنشاء منصة إلكترونية شاملة وقاعدة معلومات موحدة للطلاب السودانيين في مصر يمثل مشروعاً تعليمياً وتنظيمياً يتجاوز الجانب التقني، ويعزز الوصول إلى المعلومات والتنسيق المؤسسي وجودة الخدمات.</div>
+ <div class="grid">
+  <article class="card"><h3>01 — التنفيذ المرحلي</h3><p>البدء بدليل الجامعات والمعلومات والإرشاد، ثم إضافة الخدمات المتقدمة بعد استكمال الموافقات والربط المؤسسي.</p></article>
+  <article class="card"><h3>02 — التوعية والشراكة</h3><p>تنفيذ حملة تعريفية للطلاب وأولياء الأمور والجامعات، وبناء شراكات مؤسسية موثوقة.</p></article>
+  <article class="card"><h3>03 — الاستدامة</h3><p>تأمين تمويل مستدام وشفاف، وتحديد نموذج حوكمة ومسؤوليات تشغيل وصيانة واضحة.</p></article>
+ </div>
+</section>
+<div class="callout" style="text-align:center">
+ <strong>المنصة الرقمية الرئيسية</strong><br>
+ للوصول إلى البوابة الرقمية المرتبطة بالمبادرة:
+ <p><a class="btn external" href="https://sudan-digital-platform.vercel.app/" target="_blank" rel="noopener">فتح Sudan Digital Platform ↗</a></p>
+</div>
+</main>
+<footer class="footer">
+ <strong>ليلى | LEILA</strong><br>
+ منصة التعليم الجامعي للسودانيين في مصر<br>
+ مبادرة مقترحة بقيادة بروفيسور بابكر مالك عثمان — Al Nahda University, Cairo<br>
+ <a href="mailto:babikerosman@yahoo.com" style="color:#f2d18a">babikerosman@yahoo.com</a>
+ <p style="font-size:12px;color:#a9bfcc;margin-bottom:0">هذه واجهة تعريفية للمقترح؛ ولا تمثل اعتماداً حكومياً أو تفويضاً لتقديم الخدمات الرسمية.</p>
+</footer>
+</body>
+</html>

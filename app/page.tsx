@@ -214,6 +214,10 @@ export default async function Home() {
               Explore Evidence
             </a>
 
+<a href="/Leila_dashboard.html">
+  🎓 LEILA — Sudanese Higher Education in Egypt
+            </a>
+
           </div>
 
         </section>
