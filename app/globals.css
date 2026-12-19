@@ -511,7 +511,22 @@ a {
   background:var(--teal);
   border-color:var(--teal);
 }
+.platform-buttons a:nth-child(5) {
+  background:#d6a84f;
+  border-color:#d6a84f;
+  color:#102b46;
+  font-size:13px;
+  font-weight:800;
+  padding:12px 20px;
+  border-radius:8px;
+  box-shadow:0 3px 9px rgba(0,0,0,.18);
+}
 
+.platform-buttons a:nth-child(5):hover {
+  background:#edc875;
+  border-color:#edc875;
+  color:#102b46;
+}
 .platform-buttons a:hover {
   filter:brightness(.88);
   transform:translateY(-2px);
